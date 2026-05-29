@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PodoSalud — Consultorio de Podología</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="loader">
+    <div class="loader__bg"></div>
+
+    <div class="loader__content">
+      <!-- Logo / ícono -->
+      <div class="logo">
+        <svg class="logo__icon" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- pie izquierdo simplificado -->
+          <ellipse cx="30" cy="58" rx="18" ry="10" fill="#4ECDC4" opacity="0.25"/>
+          <path d="M18 56 C16 44 20 30 28 22 C33 17 38 18 40 24
+                   C42 30 38 38 36 44 C34 50 34 56 36 60
+                   C30 63 22 62 18 56 Z"
+                fill="#4ECDC4" />
+          <!-- dedos -->
+          <ellipse cx="40" cy="21" rx="4" ry="6" fill="#4ECDC4"/>
+          <ellipse cx="48" cy="24" rx="3.5" ry="5.5" fill="#4ECDC4"/>
+          <ellipse cx="55" cy="29" rx="3" ry="5" fill="#4ECDC4"/>
+          <ellipse cx="60" cy="36" rx="2.8" ry="4.5" fill="#4ECDC4"/>
+          <ellipse cx="62" cy="44" rx="2.5" ry="4" fill="#4ECDC4"/>
+          <!-- planta -->
+          <path d="M40 27 C46 28 56 34 62 44 C65 52 63 60 58 63
+                   C50 67 40 64 36 60 C34 56 34 50 36 44
+                   C38 38 40 32 40 27 Z"
+                fill="#2BB5AB" />
+          <!-- reflejo -->
+          <path d="M42 30 C44 32 48 38 50 46" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.3"/>
+        </svg>
+        <div class="logo__text">
+          <span class="logo__name">PodoSalud</span>
+          <span class="logo__tagline">Consultorio de Podología</span>
+        </div>
+      </div>
+
+      <!-- Barra de progreso -->
+      <div class="progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Cargando">
+        <div class="progress__track">
+          <div class="progress__bar" id="progressBar"></div>
+        </div>
+        <span class="progress__label" id="progressLabel">0%</span>
+      </div>
+
+      <!-- Mensaje de estado -->
+      <p class="status" id="statusMsg">Iniciando...</p>
+
+      <!-- Puntos animados -->
+      <div class="dots" aria-hidden="true">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+
+    <!-- Decoración de fondo -->
+    <div class="deco deco--tl" aria-hidden="true"></div>
+    <div class="deco deco--br" aria-hidden="true"></div>
+  </div>
+
+  <!-- Página principal (oculta hasta que carga) -->
+  <main id="mainContent" class="main" hidden>
+    <header class="main__header">
+      <h1>Bienvenido a PodoSalud</h1>
+      <p>Tu consultorio de podología de confianza.</p>
+    </header>
+  </main>
+
+  <script src="loader.js"></script>
+</body>
+</html>
